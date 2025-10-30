@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayathri M | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #1ac3e1;
+      --text: #120e0e;
+      --bg: #ffffff;
+      --accent: #4503ed;
+    }
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+    /* Top Navigation Bar */
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    .top-nav h3 {
+      color: var(--accent);
+      margin: 0;
+    }
+    .top-nav-links a {
+      margin: 0 15px;
+      color: #555;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .top-nav-links a:hover {
+      color: var(--accent);
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+      background: linear-gradient(180deg, var(--primary) 0%, #f8f5ff 100%);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 10px 0;
+      color: #000;
+    }
+    header p {
+      color: #333;
+      margin-top: 10px;
+      font-weight: 400;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: none; /* hide all by default */
+      animation: fade 0.4s ease-in-out;
+    }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: var(--accent);
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+      font-weight: 600;
+    }
+
+    .about p {
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 15px;
+    }
+    .skill {
+      background: var(--primary);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .project {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 15px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+    .project h3 {
+      margin: 0;
+      color: var(--accent);
+    }
+    .project p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .education div {
+      margin-bottom: 15px;
+    }
+    .education strong {
+      display: block;
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #f8f8ff;
+      color: #777;
+      font-size: 14px;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .skill {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Delay each skill slightly */
+.skill:nth-child(1) { animation-delay: 0.2s; }
+.skill:nth-child(2) { animation-delay: 0.4s; }
+.skill:nth-child(3) { animation-delay: 0.6s; }
+.skill:nth-child(4) { animation-delay: 0.8s; }
+.skill:nth-child(5) { animation-delay: 1s; }
+.skill:nth-child(6) { animation-delay: 1.2s; }
+.skill:nth-child(7) { animation-delay: 1.4s; }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="top-nav">
+    <h3>Gayathri M</h3>
+    <div class="top-nav-links">
+      <a onclick="showSection('about')">About</a>
+      <a onclick="showSection('skills')">Skills</a>
+      <a onclick="showSection('projects')">Projects</a>
+      <a onclick="showSection('education')">Education</a>
+      <a onclick="showSection('contact')">Contact</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <img src="Gayathri.jpg" alt="Gayathri" style="border-radius:50%; width:140px; height:140px; object-fit:cover; border:4px solid #0a0505;" />
+    <h1>Gayathri M</h1>
+    <p>B.E Electronics & Communication Engineering</p>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am <strong>Gayathri M</strong>, a dedicated Electronics and Communication Engineering student who loves creating interactive web applications. My goal is to combine creativity and logic to deliver meaningful solutions while continuously learning in a fast-paced environment.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">C</div>
+      <div class="skill">Java</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Figma</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Programming Quiz Website</h3>
+      <p>Developed a responsive quiz app using HTML, CSS, and JavaScript featuring multiple language quizzes, countdown timer, progress bar, and instant feedback.</p>
+      <p><strong>Role:</strong> Solo Developer | <strong>Tech:</strong> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="project">
+      <h3>Food Detection with Image Processing (CNN)</h3>
+      <p>Created a restaurant dashboard using CNN to detect idly types from images. Includes admin and customer roles for data analysis, food waste control, and ingredient viewing.</p>
+      <p><strong>Role:</strong> Frontend Developer | <strong>Tech:</strong> HTML, CSS, JavaScript, Node.js</p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="education">
+    <h2>Education</h2>
+    <div>
+      <strong>B.E. Electronics & Communication Engineering</strong>
+      Bannari Amman Institute of Technology<br />
+      CGPA: 7.77 (till 6th semester)
+    </div>
+    <div>
+      <strong>Higher Secondary (HSC)</strong>
+      Vidhya Parthi Higher Secondary School | 90.2%
+    </div>
+    <div>
+      <strong>SSLC</strong>
+      Vidhya Parthi Higher Secondary School | 80.6%
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:gayathri.m6380@gmail.com">gayathri.m6380@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/gayathri-m-9b7180264">linkedin.com/in/gayathri-m-9b7180264</a></p>
+    <p>GitHub: <a href="https://github.com/GAYATHRI6380">github.com/GAYATHRI6380</a></p>
+    <p>Phone: +91 6380825319</p>
+  </section>
+
+  <script>
+    // Show a section and hide the rest
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('section');
+      sections.forEach(section => {
+        section.style.display = 'none';
+      });
+      document.getElementById(sectionId).style.display = 'block';
+    }
+
+    // Show About section by default on page load
+    window.onload = () => showSection('about');
+  </script>
+</body>
+</html>
